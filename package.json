@@ -1,0 +1,22 @@
+{
+  "name": "github-access-report-service",
+  "version": "1.0.0",
+  "description": "Service that authenticates with GitHub and generates a report showing which users have access to which repositories within a GitHub organization.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/**/*.test.js"
+
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/auth-app": "^7.1.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cache": "^5.1.2",
+    "octokit": "^4.0.2",
+    "p-limit": "^6.1.0"
+  }
+}
